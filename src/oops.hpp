@@ -2,4 +2,5 @@
 
 #include <string>
 
-std::string oops();
+int getValidatedInt(int min, int max, const std::string& prompt, const std::string& errorM);
+
